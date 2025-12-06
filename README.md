@@ -19,7 +19,7 @@
 movigation-ai/
 ├── README.md           # 프로젝트 개요
 ├── config/             # 전역 설정 파일
-├── datas/              # 정적 데이터 (TMDB, MovieLens)
+├── datas/              # 정적 데이터 : 수현 누님의 데이터들 -> 프로젝트 폴더를 datas로 바꿨다고 생각하면 됨
 ├── storage/            # 동적 운영 데이터
 │   ├── user_profiles/  # 사용자 프로필
 │   └── model_specific/ # 모델별 특화 데이터
