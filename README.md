@@ -17,15 +17,24 @@
 
 ```
 movigation-ai/
-├── README.md                     # 프로젝트 개요 (현재 파일)
-├── datas/                        # 데이터셋
-│   └── archive/                 # MovieLens 25M
-├── models/                       # AI 모델 (핵심)
-│   └── item_cf/                 # Item-Based CF
-│       └── v1_basic/            # 기본 프로토타입
-│           └── README.md        # 상세 문서 ⭐
-├── tests/                        # 테스트 코드
-└── requirements.txt              # 의존성
+├── README.md           # 프로젝트 개요
+├── config/             # 전역 설정 파일
+├── datas/              # 정적 데이터 (TMDB, MovieLens)
+├── storage/            # 동적 운영 데이터
+│   ├── user_profiles/  # 사용자 프로필
+│   └── model_specific/ # 모델별 특화 데이터
+├── models/             # 추천 모델들
+│   ├── cbf/            # Content-Based Filtering
+│   ├── item_cf/        # Item-Based Collaborative Filtering
+│   ├── als/            # Alternating Least Squares
+│   ├── bpr/            # Bayesian Personalized Ranking
+│   └── hybrid/         # 하이브리드 모델
+├── utils/              # 공통 유틸리티
+├── experiments/        # 실험 결과 및 모델 비교
+├── notebooks/          # Jupyter 노트북 (EDA, 프로토타이핑)
+└── tests/              # 테스트 코드
+└── requirements.txt    # 의존성
+└── .gitignore          # git 추적 제외
 ```
 
 ## 기술 스택
